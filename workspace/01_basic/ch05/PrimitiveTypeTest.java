@@ -49,5 +49,10 @@ public class PrimitiveTypeTest {
 
         //final : 상수 선언
         final double PI = 3.1415926535; //final 변수는 보통 대문자로 표현
+        System.out.println(PI * 5 * 5);
+        //반지름이 4인 원이 넓이를 계산해서 출력
+//        PI = 3.14; //상수는 재할당을 할 수 없음
+        System.out.println(PI * 4 * 4);
+
     }
 }
