@@ -1,0 +1,53 @@
+package ch05;
+
+public class PrimitiveTypeTest {
+    public static void main(String[] args){ //main 메서드 : 자바 프로그램의 시작점
+        int age; // 1. 변수 선언
+        age = 25; //2. 변수에 값 할당
+        System.out.println(age); //콘솔에 지저한 값을 출력하고 줄바꿈
+        age = 30; //변수에 값을 재할당
+        System.out.println(age); //콘솔에 지정한 값을 출력하고 줄바꿈
+
+        int score = 100; //3. 변수 선언과 동시에 값 할당
+        System.out.println(score);
+
+        byte b =127;
+        System.out.println(b);
+
+        short s = 10000;
+        System.out.println(s);
+
+        int num =10000000;
+        System.out.println(num);
+
+        long bigNum = 1000000000;
+        System.out.println(bigNum);
+
+        double pi = 3.1415926535;
+        System.out.println(pi);
+        //반지름이5인 원의 넓이를 계산해서 출력
+
+        System.out.println(pi * 5 * 5);
+
+        float shortPi = 3.14F;
+        System.out.println(shortPi);
+
+        boolean isGooe = true;
+        System.out.println(isGooe);
+
+        boolean isMan = false;
+        System.out.println(isMan);
+
+        char grade = 'A';
+        System.out.println(grade);
+
+        //문자열 : 2글자 이상의 문자들을 저장
+        //큰따옴표에 문자를 묶어서 표현
+        String firstName = "멋쟁이";
+        String lastName = "사자처럼";
+        System.out.println(firstName + " " + lastName);
+
+        //final : 상수 선언
+        final double PI = 3.1415926535; //final 변수는 보통 대문자로 표현
+    }
+}
