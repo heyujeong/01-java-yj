@@ -17,10 +17,12 @@ public class ScannerSolve {
         // 이곳에 코드를 작성하세요.
         System.out.print("이름 : ");
         String name = scanner.nextLine();
-        System.out.print("총점 : ");
-        int sum = scanner.nextInt();
-        System.out.print("평균 : ");
-        double avg = scanner.nextDouble();
+        System.out.print("국어 점수 : ");
+        int koScore = scanner.nextInt();
+        System.out.print("영어점수 : ");
+        int engScore = scanner.nextInt();
+        int sum = koScore + engScore;
+        double avg = sum / 2;
 
         System.out.printf("%s님의 총점: %d, 평균: %.1f", name, sum, avg);
 
