@@ -13,7 +13,7 @@ public class OperatorSolve {
         System.out.println("10 / 3 결과 (실수): " + divResult); // 3.3333333333333335
 
         // [문제 1-2] 변수 a를 b로 나눈 '나머지'를 구하여 출력하세요.
-        int modResult = 1; // 이 부분을 수정하세요.
+        int modResult = a % b; // 이 부분을 수정하세요.
         System.out.println("10을 3으로 나눈 나머지: " + modResult); // 1
 
         System.out.println("\n=== [문제 2] 삼항 연산자와 비교 연산자 ===");
