@@ -22,7 +22,9 @@ public class ScannerSolve {
         System.out.print("영어점수 : ");
         int engScore = scanner.nextInt();
         int sum = koScore + engScore;
-        double avg = sum / 2;
+
+        double avg = (double)sum / 2;
+
 
         System.out.printf("%s님의 총점: %d, 평균: %.1f", name, sum, avg);
 
@@ -31,4 +33,3 @@ public class ScannerSolve {
         scanner.close();
     }
 }
-
