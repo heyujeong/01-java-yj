@@ -10,7 +10,7 @@ package ch07;
 // - 그 외의 점수 (음수이거나 100점을 초과하는 경우): "올바르지 않은 점수입니다." 출력
 public class IfSolve {
     public static void main(String[] args) {
-        int score = 70;
+        int score = 89;
 
         // 이곳에 코드를 작성하세요.
         if(score <= 100 && score >=90){
@@ -21,11 +21,26 @@ public class IfSolve {
             System.out.println("C");
         } else if (score <= 69 && score >= 60) {
             System.out.println("D");
-        } else if (score <= 59 && score >= 50) {
+        } else if (score <= 59 && score >= 0) {
             System.out.println("F");
         } else {
             System.out.println("올바르지 않은 점수입니다.");
         }
+
+//          다른 예시
+//        if (score < 0 || score > 100) {
+//            System.out.println("올바르지 않은 점수입니다.");
+//        } else if (score >= 90) {
+//            System.out.println("A");
+//        } else if (score >= 80) {
+//            System.out.println("B");
+//        } else if (score >= 70) {
+//            System.out.println("C");
+//        } else if (score >= 60) {
+//            System.out.println("D");
+//        } else {
+//            System.out.println("F");
+//        }
 
 
     }
