@@ -36,7 +36,6 @@ public class WhileTest {
 //            System.out.println("i: " + i + ", sum: " + sum);
             i++;
         }
-
         System.out.println("1부터 " + num + "까지의 합계: " + sum);
 
     }
