@@ -7,6 +7,7 @@ public class ForgugudanTest {
 
         for (int i = 1; i <= 9; i++) {
             System.out.printf("%d X %d = %d\n", dan, i, dan * i);
+
         }
     }
 }

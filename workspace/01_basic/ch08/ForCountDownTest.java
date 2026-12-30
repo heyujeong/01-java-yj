@@ -8,5 +8,6 @@ public class ForCountDownTest {
             Thread.sleep(1000);
         }
         System.out.println("2027년이 밝았습니다! 새해 복 많이 받으세요~~~🎆🎇✨🎉🧧🎀");
+
     }
 }
