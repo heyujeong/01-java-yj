@@ -8,6 +8,7 @@ public class ForGugudanAllTest {
                 System.out.printf("%d X %d = %d\t", k, i, i * k);
             }
             System.out.println();
+
         }
     }
 }
