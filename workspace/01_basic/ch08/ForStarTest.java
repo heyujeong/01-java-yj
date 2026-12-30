@@ -12,6 +12,7 @@ public class ForStarTest {
         System.out.println();
         star5();
     }
+
         static void star1(){
         /*
             *
