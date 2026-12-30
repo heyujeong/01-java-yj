@@ -37,6 +37,5 @@ public class WhileTest {
             i++;
         }
         System.out.println("1부터 " + num + "까지의 합계: " + sum);
-
     }
 }
