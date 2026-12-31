@@ -8,10 +8,12 @@ public class UpDownGameSolve {
         Scanner scanner = new Scanner(System.in);
 
         // 이곳에 코드를 작성하세요.
+        // 랜덤 숫자 뽑기
         int answer = (int) (Math.random() * 50) + 1;
         int cnt = 0;
 //        System.out.println(answer);
 
+        // 숫자 맞히기
         while (true) {
             System.out.print("1~50 사이 숫자 입력: ");
             int guess = scanner.nextInt();

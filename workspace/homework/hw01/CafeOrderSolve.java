@@ -48,7 +48,6 @@ public class CafeOrderSolve {
         if (totalPrice >= 15000) {
             discountPrice = totalPrice / 10;
         }
-
         System.out.printf("총 주문 금액: %d원\n 할인 금액: %d원\n 최종 결제 금액: %d원", totalPrice, discountPrice, totalPrice-discountPrice);
     }
 
