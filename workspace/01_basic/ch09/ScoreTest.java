@@ -24,5 +24,6 @@ public class ScoreTest {
         int totalSum = haruSum + namuSum;
         double totalAvg = totalSum / (3 * 2.0);
         System.out.println("전체 총점: " + totalSum + ",평균: " + totalAvg);
+
     }
 }
